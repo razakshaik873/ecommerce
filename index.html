@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple E-Commerce Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Segoe+UI&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <header>
+    <h1>My Shop</h1>
+    <div class="cart">🛒 Cart (<span id="cart-count">0</span>)</div>
+  </header>
+
+  
+  <div class="filters">
+    <select id="categoryFilter">
+      <option value="all">All Categories</option>
+      <option value="electronics">Electronics</option>
+      <option value="clothing">Clothing</option>
+    </select>
+
+    <select id="priceFilter">
+      <option value="all">All Prices</option>
+      <option value="0-1000">Below ₹1000</option>
+      <option value="1000-20000">₹1,000 - ₹20,000</option>
+      <option value="20000-100000">Above ₹20,000</option>
+    </select>
+  </div>
+
+
+  <div class="product-container" id="product-container">
+
+  </div>
+
+
+  <div id="cart-popup" class="cart-popup hidden">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <button onclick="closeCart()">Close</button>
+  </div>
+
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
